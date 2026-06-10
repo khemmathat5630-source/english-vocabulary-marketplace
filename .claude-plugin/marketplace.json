@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "english-vocabulary-marketplace",
+  "description": "Daily English vocabulary teacher for Claude Cowork",
+  "owner": {
+    "name": "WINDOW X"
+  },
+  "plugins": [
+    {
+      "name": "english-vocabulary",
+      "description": "Daily English vocabulary teacher: 35 new words a day with meanings and examples, followed by a test (multiple choice, fill-in-the-blank, sentence-based) and scored results.",
+      "source": "./plugins/english-vocabulary",
+      "category": "education"
+    }
+  ]
+}

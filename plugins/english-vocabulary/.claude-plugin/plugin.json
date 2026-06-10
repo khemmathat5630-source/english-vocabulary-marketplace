@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "english-vocabulary",
+  "description": "Daily English vocabulary teacher: 35 new words a day with meanings and examples, followed by a test (multiple choice, fill-in-the-blank, sentence-based) and scored results.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ayeshasyesda06-dev"
+  },
+  "homepage": "https://github.com/ayeshasyesda06-dev/ai-vocab-builder"
+}
